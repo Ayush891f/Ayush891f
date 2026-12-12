@@ -69,35 +69,6 @@ I love working on:
 
 ---
 
-
-## 🤖 AI Systems Evaluation Intern — AirDawg Labs / Caudal AI
-
-📍 Remote | Jul 2026 - Aug 2026
-
-### 🧠 LLM Evaluation & Task Design
-
-- Designed and refined **prompts for task generation**, creating challenging tasks for evaluating **Large Language Models (LLMs)**.
-- Authored and validated **AI evaluation tasks** using **Cursor-based workflows**.
-
-### 🔍 Model Evaluation
-
-Evaluated LLM outputs based on:
-
-- ✅ Accuracy
-- 🎯 Relevance
-- 🔄 Consistency
-- 📋 Completeness
-- 📌 Instruction Adherence
-
-### 🧪 Quality Assurance & Failure Analysis
-
-- Conducted **static checks, manual reviews, and iterative validation** of AI-generated outputs.
-- Performed **failure analysis** to identify recurring model failure patterns.
-- Helped improve the overall quality and reliability of AI evaluation workflows.
-
-
----
-
 # 🚀 Featured Projects
 
 
